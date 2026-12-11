@@ -26,9 +26,12 @@
   </picture>
 
   <picture>
+<!--
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=barangovenc&layout=compact&langs_count=6&bg_color=000000&title_color=ffffff&text_color=ffffff&border_color=30363d">
     <img height="165" alt="My most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=barangovenc&layout=compact&langs_count=6&bg_color=ffffff&title_color=000000&text_color=000000&border_color=d0d7de">
   </picture>
+-->
 </p>
 
 <h2 align="center">Contributions</h2>
